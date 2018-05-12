@@ -1,8 +1,8 @@
-Welcome to the Workingset-Creation-using-Site-ID wiki!
+**Welcome to the Workingset-Creation-using-Site-ID wiki!**
 
-Workingset creation on OSS:
+**Workingset creation on OSS:**
 
-Advanced workingset:
+**Advanced workingset:**
 
 LTE: LNBTS parent to the least child (either pick site by siteId or by enbName), where CPV0001 and CPV0002 are two typical examples of site IDs, in which query picks corresponding values only from DB:
 
@@ -32,8 +32,9 @@ GSM: BTS to least child:
 
 //NOKBSC:BTS[name() like '%CPV0001%' or name() like '%CPV0002%']
 
+Querying all above (in concatenation) would make up alarm listing from parent to child level
+
 Use Pipe symbol to concatenate multiple queries in advanced CM query:
 
 //NOKLTE:LNBTS[siteId() in ('CPV0001','CPV0002')] | //NOKRNC:WBTS[name() like '%CPV0001%' or name() like '%CPV0002%'] | //NOKBSC:BTS[name() like '%CPV0001%' or name() like '%CPV0002%']
 
-Querying all above (in concatenation) would make up alarm listing from parent to child level
